@@ -1,0 +1,251 @@
+{
+  "main": {
+    "id": "5fdb0e1719997991",
+    "type": "split",
+    "children": [
+      {
+        "id": "95621d5529597c02",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "844a35610c952389",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bee977e094d91461",
+    "type": "split",
+    "children": [
+      {
+        "id": "0fa80420bcbf9af0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f3938a27e09e298",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "440434c341fe5fae",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:Book",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "12aea6cc9c6ed4cb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 329.5
+  },
+  "right": {
+    "id": "c062d6a65f113f8c",
+    "type": "split",
+    "children": [
+      {
+        "id": "eadb836354521449",
+        "type": "tabs",
+        "dimension": 66.75824175824175,
+        "children": [
+          {
+            "id": "7d62152711f6c515",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "4f2243b8e42902e7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "60f613787657fc86",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {
+                "calendar": "ID_1a484bc9b99b",
+                "ephemeral": {
+                  "viewState": 1,
+                  "displaying": {
+                    "day": 28,
+                    "month": 7,
+                    "year": 578
+                  },
+                  "displayDayNumber": true,
+                  "displaySeasonColors": true,
+                  "interpolateColors": true,
+                  "displayMoons": true,
+                  "displayWeather": true
+                },
+                "id": "ID_8a1a9b4b6b48"
+              },
+              "icon": "CALENDARIUM",
+              "title": "Calendarium"
+            }
+          },
+          {
+            "id": "52de56c8801ea7d9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "fafadedf3211b877",
+        "type": "tabs",
+        "dimension": 33.24175824175824,
+        "children": [
+          {
+            "id": "7a9d8bccfe4f82c1",
+            "type": "leaf",
+            "state": {
+              "type": "fantasy-statblocks-creature-pane",
+              "state": {},
+              "icon": "skull",
+              "title": "Combatant"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
+      "obsidian-5e-statblocks:Open Creature pane": false,
+      "templater-obsidian:Templater": false,
+      "calendarium:Open Calendarium": false
+    }
+  },
+  "active": "4f3938a27e09e298",
+  "lastOpenFiles": [
+    "Greyhawk/Das Geheimnis von Saltmarsh/Leute/Haus Secunforth.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Geschichten/Die weisse Frau bei den Klippen.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Leute/Eufenia Wasserbieber.md",
+    "Images/NPC/Salinmoor.png",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Sessions/2024-2 Grotte der Nachthexe.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Aufgaben/Rätsel und offene Fragen.md",
+    "Greyhawk/Expeditionen in Greyhawk/Old-School-Essentials-Markdown/7. Monsters/Monster Stats/Berserker.md",
+    "Greyhawk/Expeditionen in Greyhawk/Old-School-Essentials-Markdown/7. Monsters/Monster Stats/Beetle, Giant.md",
+    "Greyhawk/Expeditionen in Greyhawk/Old-School-Essentials-Markdown/7. Monsters/Monster Stats/Bear.md",
+    "Greyhawk/Expeditionen in Greyhawk/Old-School-Essentials-Markdown/7. Monsters/Monster Stats/Bat.md",
+    "Greyhawk/Expeditionen in Greyhawk/Old-School-Essentials-Markdown/7. Monsters/Monster Stats/Baslisk.md",
+    "Greyhawk/Expeditionen in Greyhawk/Old-School-Essentials-Markdown/7. Monsters/Monster Stats/Bandit.md",
+    "Greyhawk/Expeditionen in Greyhawk/Old-School-Essentials-Markdown/7. Monsters/Monster Stats/Ape, White.md",
+    "Greyhawk/Expeditionen in Greyhawk/Old-School-Essentials-Markdown/7. Monsters/Monster Stats/Acolyte.md",
+    "Greyhawk/Expeditionen in Greyhawk/Old-School-Essentials-Markdown/7. Monsters/1. General.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Orte/Höhle der Nachthexe.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/AD&D 2nd Edition/Magie/Wizard/1 - Charm Person (Ench).md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/AD&D 2nd Edition/Magie/Wizard/1 - Find Familiar (Conj).md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Party/Juppsen.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/AD&D 2nd Edition/Magie/Wizard/2 - Ray of Enfeeblement (Ench).md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Party/Runa.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Party/Loragella.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Party/Firion.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Party/Conan.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Sessions/2025-2 Verlassene Villa.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Leute/Ned Shakeshaft.md",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Leute/Reginald I..md",
+    "Images/Items/Scroll_Tube.png",
+    "Images/Items/Poison_Dagger.png",
+    "Images/Items/Unconfirmed 597128.crdownload",
+    "Images/NPC/Ned.png",
+    "Images/Items/Erotisches_Buch.jpg",
+    "Images/Items/Unconfirmed 560837.crdownload",
+    "Images/Items/Tome.png",
+    "Images/Items/Unconfirmed 361476.crdownload",
+    "Images/Items/Ablassbeutel.png",
+    "Images/Items/Unconfirmed 373616.crdownload",
+    "Greyhawk/Expeditionen in Greyhawk",
+    "Images/Scenes/Haunted_House.png",
+    "Images/Scenes",
+    "PDF/Charakterblatt_2e__JUPPSEN-250826.pdf",
+    "Images/Maps/Geisterschiff.jpg",
+    "Images/Maps/Grotto_Sea_Hag.jpg",
+    "Images/Maps/Unconfirmed 828922.crdownload",
+    "Images/Items",
+    "Greyhawk/Das Geheimnis von Saltmarsh/Gegenstände",
+    "Saltmarsh/Untitled.canvas",
+    "Untitled 1.canvas",
+    "Untitled.canvas"
+  ]
+}

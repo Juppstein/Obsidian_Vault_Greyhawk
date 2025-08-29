@@ -1,0 +1,507 @@
+{
+  "mapMarkers": [
+    {
+      "id": "Saltmarsh_Stadtkarte",
+      "lastAccessed": 1756282046865,
+      "markers": [
+        {
+          "id": "ID_f948bb69e928",
+          "type": "default",
+          "loc": [
+            3019.0113919600294,
+            1056.828183010609
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Stadttor",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_a899197bdaea",
+          "type": "default",
+          "loc": [
+            2573.8990670135368,
+            1174.040583675939
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.25825793745621184,
+            -0.7201732140496745
+          ],
+          "description": "Wache und Gefängnis",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_485978fa19c8",
+          "type": "default",
+          "loc": [
+            2429.101862849933,
+            1077.265787327266
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.2369700368075816,
+            -0.6796591669977428
+          ],
+          "description": "Taverne zur Strohziege",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_2ada09888ad9",
+          "type": "default",
+          "loc": [
+            1900.2796630859375,
+            549.1181640625
+          ],
+          "link": "Eliander Feuerborn",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_48ebd9488aab",
+          "type": "default",
+          "loc": [
+            1858.2796630859375,
+            919.1181640625
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Königliche Minengesellschaft",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_a9eab84afb48",
+          "type": "default",
+          "loc": [
+            1510.3011474609375,
+            766.258056640625
+          ],
+          "link": "Keledek der Unerwähnte",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_1afa8b0ae869",
+          "type": "default",
+          "loc": [
+            1305.2258605957031,
+            1300.1290283203125
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Handelshaus",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_49cad8d9dad8",
+          "type": "default",
+          "loc": [
+            1436.666748046875,
+            1450.47314453125
+          ],
+          "link": "Kreb Shenker",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Taverne zum leeren Netz",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_098a384a680a",
+          "type": "default",
+          "loc": [
+            1708.5161743164062,
+            1379.763427734375
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Grüner Markt",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_294999f9daa9",
+          "type": "default",
+          "loc": [
+            1970.5161743164062,
+            1569.763427734375
+          ],
+          "link": "Alte Brücke",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_e85959ba6928",
+          "type": "default",
+          "loc": [
+            1918.4731903076172,
+            1868.9031982421875
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Taverne zur Reissenden Leine",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_998a1a49f90b",
+          "type": "default",
+          "loc": [
+            1552.903305053711,
+            1758.6021728515625
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Wochenmarkt",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_286be84a58aa",
+          "type": "default",
+          "loc": [
+            1618.860336303711,
+            1928.9033203125
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Rathaus",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_7b38694b6bf8",
+          "type": "default",
+          "loc": [
+            1370.860336303711,
+            2060.9033203125
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Schmiede zum Zwergenamboss",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_996b0a4b4879",
+          "type": "default",
+          "loc": [
+            1371.0968017578125,
+            2758.9462890625
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.6068953561510119,
+            -0.3836308902512066
+          ],
+          "description": "Schifffahrtsgilde",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_e9480bcbd828",
+          "type": "default",
+          "loc": [
+            1073.4409637451172,
+            3200.9034423828125
+          ],
+          "link": "Ingo der Viehtreiber",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_783bc8290ab8",
+          "type": "default",
+          "loc": [
+            896.0215454101562,
+            3334.51611328125
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Schreinergilde",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_3b6b3a79b96a",
+          "type": "default",
+          "loc": [
+            1322.0215454101562,
+            3638.51611328125
+          ],
+          "link": "Wellgar Brinehanded",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Tempel des Procan",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_ca7848080829",
+          "type": "default",
+          "loc": [
+            1711.1183166503906,
+            3721.3765869140625
+          ],
+          "link": "Krag",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Friedhof",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_8bba594a7888",
+          "type": "default",
+          "loc": [
+            1548.7742614746094,
+            3391.010986328125
+          ],
+          "link": "Winston",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Winstons Gemischtwaren",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_48b8388afa9a",
+          "type": "default",
+          "loc": [
+            2483.1398315429688,
+            2682.9677734375
+          ],
+          "link": "Ferrin Castilar",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Meereshain des Obad-Hai",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        },
+        {
+          "id": "ID_f8087ad9ba68",
+          "type": "default",
+          "loc": [
+            1374.021499633789,
+            1735.8494873046875
+          ],
+          "link": "Gellan Erstwasser",
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        }
+      ],
+      "overlays": [],
+      "shapes": [],
+      "files": [
+        "Greyhawk/Das Geheimnis von Saltmarsh/Orte/Saltmarsh (Stadtkarte M0).md"
+      ]
+    },
+    {
+      "id": "MapCalcExample",
+      "lastAccessed": 1756383458189,
+      "markers": [
+        {
+          "id": "ID_189b0a3a5969",
+          "type": "default",
+          "loc": [
+            401.2204246520996,
+            336.75267028808594
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_ea09583b09ea",
+          "type": "default",
+          "loc": [
+            570.7688255310059,
+            431.5699005126953
+          ],
+          "layer": "%5B%5Bsaltmarsh_unnumbered.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_48995878bb99",
+          "type": "default",
+          "loc": [
+            2633.2960582123933,
+            3937.2314109524505
+          ],
+          "layer": "%5B%5BGeisterschiff.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        }
+      ],
+      "overlays": [],
+      "shapes": [],
+      "files": []
+    },
+    {
+      "id": "Geisterschiff",
+      "lastAccessed": 1756384108592,
+      "markers": [
+        {
+          "id": "ID_2949d83ab98b",
+          "type": "default",
+          "loc": [
+            1206.4731140136719,
+            1859.0215454101562
+          ],
+          "layer": "%5B%5BGeisterschiff.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Grosses Loch (zu den Kisten)",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "always"
+        }
+      ],
+      "overlays": [],
+      "shapes": [],
+      "files": [
+        "Greyhawk/Das Geheimnis von Saltmarsh/Orte/Geisterschiff.md"
+      ]
+    }
+  ],
+  "defaultMarker": {
+    "type": "default",
+    "iconName": "map-marker",
+    "color": "#dddddd",
+    "transform": {
+      "size": 6,
+      "x": 0,
+      "y": -2
+    },
+    "isImage": true,
+    "imageUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAABV5JREFUSEuNVltoVEcY/v5z9prdjbtrLprEmLQGDIpg1GposaigiEKl1aKgotWklaAo1BSEeulLSPokWNFSYsBGQe1L60MroaGhGgkG42qUxmhiYnST7Gav2c2e27QzuTTbaMmB2cOZ+ef75vtvs8QYkwEYRMQwi4cxZgKgz9aeGGMEIJOIIrPAx4T9HCIKz8aeg4uHMeYgotHpm9TFi7/0BwLkLi6uC3d3Q+N2/PgAskpKMPj0aXVOQUHC+/Dhd9P3Mcb4gaN8bopggiSHiIZYbq6Deb1/vBoaWiExBpPdDjk/H+7WVoEzsGY1kv39gCsTSiCAkoL89vDQ8IfzBgfTDjiDQJCUlX0efPXqgqKqsLpccJ46hZHNmxGNRGAYBpcKAwwuEJx376K/+isYmgqHLCFnQWGFu6Pjh+lq0hQ8Xb482/P69ZBqt8MCBsv+z+DftUsAJ5NJ8ZYkaWpwILmxEaOXL4s5l6FjkXeuk3y+KSVpBMH5eY+TSqrUnJkJ97lzGCgthaqqGB4exp2mJgQaG2GTJJSdPInipUtBRGJEN22CLEmgeAxmktrLQqGVkyqmCOI7dhwPNzfXSbIMk6ZBvnEDwfx8MMPALw0N6KmtQ64kwUEiIfD+1atwlpYKnHhHB8YOHYLVZoOsaShaubI6t6np27QYRPPyUhFFsUgALAsXIn6pHimLFbIs46fDh2FqakK2LMM2nnFYdPQoLLt3C7eNPX6MUEUFMvi6zQaLRMpy/6A1jSC4ahVL9PSIILKcbCj1l6B7vQLsXk0NEleuwCNJwkWyYaCguhps+3axPnL/PkJVVfDIMgeHbDKjPBgU3hE/pwFpf1aWzj90ZkDVDdivXUO8sBAwGJLhEJ4fPAipuxsZRHDl5aH49m0RG14Z3b83QztxAh6TSazzgJeHQmYi0gRB34YNX+PBg28MxqAzBsUwkHXzJoJZWeKEfJCqwtLVBeg6sGwZ4qoq5hOJBJ4cOwanzycUZExkWWrbNvu6hoYx0Sp6t2zZKbW1XeEEGidgBpKqhnf7++H3+8fznzcsZoBA4nucGHh2txX+I0cwz2xGpiTBSgTzPwp+C4fl07zHTVSw5UV2dmqSQGUMY7oOZ2UljAMHBBhfE4hcjSRB0zQx33r8OGwtLZjL3TNBwEE/iEb/jQEnCZSXs3BXlwBSGaAwHeqiEiz8+WeEolHoug5mcKJxNTz//3r0CP1792Ke2QS3JMNGBBMRNK8X63p70wm6c3KqyWyu1cbGRBxUnn6GjriqodDng5JKjasQYWUIBoJo37MH3kAA3gnfW3hlk8yVVa+NRdLrYHTr1orXra3fG2YzNEURsdAzXRgNjiCvvh7JJUumYsFd8+D6dcRqa5HN+1UqJXxvc7vBIhEMZGSs/tTvb5vR7NSionu9sdgK3eUSp01Fo1D0cRXvdHYiPhoHYwZ6e1/gyScfY75sgluW4XJ7YJJIgMcslvYtgcDMViGkV1aan926dc8AlvGer0QiQklS12FZvx6umhqMJhJorqyEu7NTBNZBBLvbLXwfDodvtsViH/HsmdGLJifYhQtf9F28eHq0ry9Xt1qhJZNQdAMJZiDz7Fl0+HxInT+PubIJTpMMxxw3EI0gZbH8uubMmR/nVFU1vrVdTy707Ntns7e0/DkSj68wPB4kBwdF8aVMJjwbG4NT3LESrBKBzGbY7Y728oH+94iXCmNZRBSYoeBNV2b3xo07Yz7fAmtBQV3oeQ8UQ4cy0V9cRUUIv3xZ7cjNvbO2s/P29FMzxuxElHzjjTbd8D+bPADCs/03wRhzEVEs7cJ5G/hEtXNbIqKpAP6f/eSevwFWJrE1AALxygAAAABJRU5ErkJggg=="
+  },
+  "markerIcons": [],
+  "color": "#dddddd",
+  "lat": 39.983334,
+  "long": -82.98333,
+  "notePreview": false,
+  "layerMarkers": true,
+  "previousVersion": "6.0.5",
+  "version": {
+    "major": 6,
+    "minor": 0,
+    "patch": 5
+  },
+  "warnedAboutMapMarker": false,
+  "copyOnClick": false,
+  "displayMarkerTooltips": "always",
+  "displayOverlayTooltips": true,
+  "configDirectory": null,
+  "mapViewEnabled": true,
+  "mapViewParameters": {},
+  "enableDraw": true,
+  "defaultUnitType": "imperial",
+  "defaultTile": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultTileDark": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultAttribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors &copy; <a href=\"https://carto.com/attributions\">CARTO</a>",
+  "defaultTileSubdomains": "a,b,c,d"
+}

@@ -1,0 +1,11 @@
+
+- Saltmarsh soll auf den Ruinen eines anderen untergegangenen Ortes erbaut sein. **Suche nach Zugängen?**
+- Bis vor 20 Jahren gab es hier keine Zwerge. Die Leute vermuten, dass sie auf Initiative des Königs hierher kamen, um eventuelle Vorkommen von Edelmetallen auszukundschaften.
+- Konflikt: **Loyalisten** (mehr Ein uss durch Keoland) vs. **Traditionalisten** (Eigenständigkeit)
+- Silberminen zw. Saltmarsch und Seaton, von Zwergen betrieben, von der Krone beauftragt.
+- Die alte Brücke zu überqueren verursacht dem Kleriker Übelkeit und Erbrechen, gleich wie Pixies
+- Hinter [[Keledek der Unerwähnte]] flattert etwas Unsichtbares hinterher wenn er herumläuft
+- Die Handelsgesellschaft am Hafen scheint für [[Iuz]] zu arbeiten
+- Die Leute haben Angst vor [[Keledek der Unerwähnte]]. Sie sprechen auch seinen Namen nicht laut aus, weil sie glauben, er könne dann das laufende Gespräch mithören.
+- Die Stimmung der Bevölkerung ändert sich übermässig sobald Nebel aufkommt.
+- Wir konnten eine Prozession beobachten, die o ensichtlich dem Meer bei den Klippen ein Menschenopfer aus ihren Reihen darbrachte. Das Opfer war in eine weisse Robe gekleidet, der Rest der Prozession in schwarze Roben mit schwarzen Handschuhen, die Gesichter durch eine Kapuze verborgen. Es ist noch unklar, ob der Tempel von Procan direkt etwas damit zu tun hat.
